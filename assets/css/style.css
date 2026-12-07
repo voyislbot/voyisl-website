@@ -445,10 +445,14 @@ ul{list-style:none}
 .solution-hub-card .family,.solution-detail-card .family{display:block;color:var(--gold-dark);font-size:15px;font-weight:700;margin-bottom:12px}
 .solution-hub-card p,.solution-detail-card p{color:var(--muted);font-size:14px;line-height:1.9}
 .solution-hub-card ul,.solution-detail-card ul{display:grid;gap:8px;margin-top:16px}
-.solution-hub-card p{min-height:3.8em}
+.solution-hub-card p{min-height:5.7em}
 .solution-hub-card ul{min-height:85px;align-content:start}
 .solution-hub-card li,.solution-detail-card li{position:relative;padding-left:16px;color:#555;font-size:13.5px;line-height:1.7}
 .solution-hub-card li::before,.solution-detail-card li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+@media(min-width:761px) and (max-width:1199px){
+  .solution-hub-card .eyebrow{min-height:40.78px}
+  .solution-hub-card p{min-height:7.6em}
+}
 @media(min-width:761px){
   .solution-hub-card .solution-card-main:not(:has(ul)) .solution-card-media{margin-top:123px}
 }
