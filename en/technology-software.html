@@ -7,7 +7,7 @@
 <meta name="description" content="VT-Navigara&#x27;s two universal software architectures reconcile differences among operating systems, SoC platforms and other hardware, supporting cross-platform software reuse.">
 <link rel="preload" as="image" href="../assets/img/technology-platform-banner-20261109-v2.webp" media="(min-width: 761px)" type="image/webp" fetchpriority="high">
 <link rel="preload" as="image" href="../assets/img/technology-platform-banner-20261109-v2-mobile-20261113.webp" media="(max-width: 760px)" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/css/style.min.css?v=20261207notes">
+<link rel="stylesheet" href="../assets/css/style.min.css?v=20261207inline">
 </head>
 <body>
 <header class="site-header">
@@ -29,7 +29,7 @@
 </section>
 <section class="sec"><div class="wrap">
   <div class="platform-board reveal">
-    <div class="platform-board-head"><span class="en">VT-Navigara</span><h2>Universal Software Architectures</h2><p>VT-Fundra and VT-Bridgara connect underlying hardware and operating environments with functional algorithms, enabling proprietary software to migrate across SoC platforms, operating systems and vehicle models with limited modification and to be reused across intelligent driving<sup class="driving-ref" aria-label="Footnote">*</sup>, intelligent cockpit and non-automotive applications.</p></div>
+    <div class="platform-board-head"><span class="en">VT-Navigara</span><h2>Universal Software Architectures</h2><p>VT-Fundra and VT-Bridgara connect underlying hardware and operating environments with functional algorithms, enabling proprietary software to migrate across SoC platforms, operating systems and vehicle models with limited modification and to be reused across intelligent driving<sup class="driving-ref" aria-label="Footnote">*</sup>, intelligent cockpit and non-automotive applications.<span class="driving-note-inline">(* Primarily includes our mass-production intelligent driving solutions covering multiple driving assistance functions, as well as ADS design wins.)</span></p></div>
     <div class="architecture-list">
       <div class="architecture-row"><div class="architecture-code">VT-Bridgara</div><div class="architecture-copy"><b>Function Enablement Architecture</b><p>Comprises middleware, standardized interfaces and a library of reusable software and algorithm modules. The middleware provides data access, inter-module communication and service invocation, while standardized interfaces define data inputs, outputs and interactions so algorithms developed for one model can be reused and reconfigured for others.</p><p>The reusable library covers calibration, visual perception, fusion positioning and mapping, planning, decision-making and control, and can compose modules supporting NOA, APA, RPA, HPA, AVP, TJP and HWP. Industry-standard components such as AUTOSAR can be integrated.</p></div></div>
       <div class="architecture-row"><div class="architecture-code">VT-Fundra</div><div class="architecture-copy"><b>Foundational Adaptation Architecture</b><p>Comprises a hardware abstraction layer, device drivers and underlying resource management software, decoupling upper-layer algorithms from specific hardware and operating environments. The HAL routes requests for camera images, IMU measurements, vehicle-network messages and computing resources, while resource-management software allocates computing power, memory and communication bandwidth according to real-time requirements.</p><p>The architecture can integrate hypervisors, bootloaders and board support packages to provide the foundation for operating-system execution, system isolation and migration across SoC platforms.</p></div></div>
@@ -45,8 +45,7 @@
     
     <div class="platform-principles">REPLICABLE · ITERATIVE · SCALABLE</div>
   </div>
-</div><p class="driving-note-inline">* Primarily includes our mass-production intelligent driving solutions covering multiple driving assistance functions, as well as ADS design wins.</p>
-</section>
+</div></section>
 
 <footer class="site-footer">
   <div class="wrap">

@@ -7,7 +7,7 @@
 <meta name="description" content="VT-Navigara 的兩大通用軟件架構協調不同操作系統、SoC 平臺及硬件之間的差異，支持自研軟件算法跨平臺遷移與複用。">
 <link rel="preload" as="image" href="../assets/img/technology-platform-banner-20261109-v2.webp" media="(min-width: 761px)" type="image/webp" fetchpriority="high">
 <link rel="preload" as="image" href="../assets/img/technology-platform-banner-20261109-v2-mobile-20261113.webp" media="(max-width: 760px)" type="image/webp" fetchpriority="high">
-<link rel="stylesheet" href="../assets/css/style.min.css?v=20261207notes">
+<link rel="stylesheet" href="../assets/css/style.min.css?v=20261207inline">
 </head>
 <body>
 <header class="site-header">
@@ -29,7 +29,7 @@
 </section>
 <section class="sec"><div class="wrap">
   <div class="platform-board reveal">
-    <div class="platform-board-head"><span class="en">VT-Navigara</span><h2>通用軟件架構</h2><p>VT-Fundra 基礎適配架構與 VT-Bridgara 功能賦能架構共同連接底層硬件、操作系統與上層功能算法，使自研算法能夠以有限修改遷移至不同 SoC 平台、操作系統和車型，並支持智能駕駛<sup class="driving-ref" aria-label="註腳">*</sup>、智能座艙及汽車以外場景的軟件複用。</p></div>
+    <div class="platform-board-head"><span class="en">VT-Navigara</span><h2>通用軟件架構</h2><p>VT-Fundra 基礎適配架構與 VT-Bridgara 功能賦能架構共同連接底層硬件、操作系統與上層功能算法，使自研算法能夠以有限修改遷移至不同 SoC 平台、操作系統和車型，並支持智能駕駛<sup class="driving-ref" aria-label="註腳">*</sup>、智能座艙及汽車以外場景的軟件複用。<span class="driving-note-inline">（*主要包括已量產的ADAS解決方案及已獲得定點的ADS解決方案）</span></p></div>
     <div class="architecture-list">
       <div class="architecture-row"><div class="architecture-code">VT-Bridgara</div><div class="architecture-copy"><b>功能賦能架構</b><p>由中間件、標準化接口和可重用軟件及算法模組庫組成。中間件提供數據訪問、模組間通信與服務調用機制；標準化接口定義模組的數據輸入輸出及交互方式，使為一個車型開發的算法能夠經過有限適配後複用於其他車型。</p><p>可重用算法庫覆蓋校準、視覺感知、融合定位與建圖、規劃、決策及控制，可組合成支持 NOA、APA、RPA、HPA、AVP、TJP 及 HWP 等功能的軟件模組，並可整合 AUTOSAR 等行業標準組件。</p></div></div>
       <div class="architecture-row"><div class="architecture-code">VT-Fundra</div><div class="architecture-copy"><b>基礎適配架構</b><p>由硬件抽象層（HAL）、設備驅動程序和底層資源管理軟件組成，將上層軟件算法與具體硬件及運行環境解耦。HAL 負責轉發攝像頭、IMU、車輛網絡及計算資源等請求，底層資源管理軟件按實時需求分配算力、內存和通信帶寬。</p><p>架構還可整合虛擬機管理程序、引導程序及板級支援套件，為操作系統運行、系統隔離及跨 SoC 平台部署提供基礎。</p></div></div>
@@ -45,8 +45,7 @@
     
     <div class="platform-principles">可複製 · 可迭代 · 可擴展</div>
   </div>
-</div><p class="driving-note-inline">* 主要包括已量產的ADAS解決方案及已獲得定點的ADS解決方案。</p>
-</section>
+</div></section>
 
 <footer class="site-footer">
   <div class="wrap">
