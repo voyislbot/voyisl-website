@@ -1371,7 +1371,7 @@ body{background:var(--bg)}
 html[lang="cn"] .logo-img,
 html[lang="tw"] .logo-img,
 html[lang="zh-CN"] .logo-img,
-html[lang="zh-Hant"] .logo-img{height:24px}
+html[lang="zh-Hant"] .logo-img{height:36px}
 .nav{gap:26px}
 .nav a,
 .nav .has-drop>a{color:#242424}
@@ -2304,7 +2304,7 @@ html[lang="en"] .logo{flex:0 0 auto}
   html[lang="cn"] .logo-img,
   html[lang="tw"] .logo-img,
   html[lang="zh-CN"] .logo-img,
-  html[lang="zh-Hant"] .logo-img{height:22px}
+  html[lang="zh-Hant"] .logo-img{height:34px}
 }
 
 /* Technology Platform hero */
