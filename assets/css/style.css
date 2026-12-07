@@ -2256,10 +2256,16 @@ html[lang="en"] .page-hero.solutions-hero .hero-desc{
   hyphens:auto;
 }
 html[lang="en"] .logo{flex:0 0 auto}
+@media(min-width:1360px){
+  html[lang="en"] .header-inner{
+    width:min(1280px,calc(100% - 48px));
+    margin-left:calc((100% - 1200px) / 2);
+    margin-right:auto;
+  }
+}
 .logo-img.logo-img-en{
-  width:540px;
-  max-width:540px;
-  margin-left:-100px;
+  width:490px;
+  max-width:490px;
   height:auto;
   object-fit:contain;
 }
@@ -2267,14 +2273,12 @@ html[lang="en"] .logo{flex:0 0 auto}
   .logo-img.logo-img-en{
     width:400px;
     max-width:400px;
-    margin-left:-24px;
   }
 }
 @media(min-width:1025px) and (max-width:1199px){
   .logo-img.logo-img-en{
-    width:305px;
-    max-width:305px;
-    margin-left:-20px;
+    width:270px;
+    max-width:270px;
   }
 }
 @media(max-width:1024px){
