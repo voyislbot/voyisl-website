@@ -2257,27 +2257,27 @@ html[lang="en"] .page-hero.solutions-hero .hero-desc{
 }
 html[lang="en"] .logo{flex:0 0 auto}
 .logo-img.logo-img-en{
-  width:400px;
-  max-width:400px;
+  width:440px;
+  max-width:440px;
   height:auto;
   object-fit:contain;
 }
 @media(min-width:1200px) and (max-width:1359px){
   .logo-img.logo-img-en{
-    width:340px;
-    max-width:340px;
+    width:370px;
+    max-width:370px;
   }
 }
 @media(min-width:1025px) and (max-width:1199px){
   .logo-img.logo-img-en{
-    width:260px;
-    max-width:260px;
+    width:285px;
+    max-width:285px;
   }
 }
 @media(max-width:1024px){
   .logo-img.logo-img-en{
-    width:340px;
-    max-width:340px;
+    width:360px;
+    max-width:360px;
   }
 }
 @media(max-width:760px){
@@ -2290,8 +2290,8 @@ html[lang="en"] .logo{flex:0 0 auto}
   .page-hero.solutions-hero .inner{width:100%}
   html[lang="en"] .page-hero.solutions-hero .inner{width:100%}
   .logo-img.logo-img-en{
-    width:320px;
-    max-width:calc(100vw - 70px);
+    width:340px;
+    max-width:calc(100vw - 50px);
   }
   html[lang="cn"] .logo-img,
   html[lang="tw"] .logo-img,
