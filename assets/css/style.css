@@ -3290,12 +3290,6 @@ body:not(.home-page) .news-list{grid-template-columns:repeat(4,minmax(0,1fr))}
   }
 }
 
-/* 2026-12-07: defer off-screen homepage paint after the LCP hero. */
-.home-page .sec{
-  content-visibility:auto;
-  contain-intrinsic-size:auto 900px;
-}
-
 /* Mobile GPUs handle large translucent blur layers poorly; keep the same look with solid surfaces. */
 @media(max-width:760px){
   .site-header,

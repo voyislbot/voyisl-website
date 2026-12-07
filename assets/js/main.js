@@ -25,10 +25,22 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
       });
-    }, { threshold: 0, rootMargin: "260px 0px" });
+    }, { threshold: 0, rootMargin: "600px 0px" });
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add("in"); });
+  }
+  var lazyImages = document.querySelectorAll('img[loading="lazy"]');
+  if ("IntersectionObserver" in window && lazyImages.length) {
+    var imageObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.loading = "eager";
+          imageObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "600px 0px", threshold: 0 });
+    lazyImages.forEach(function (img) { imageObserver.observe(img); });
   }
   var form = document.getElementById("contactForm");
   if (form) {
