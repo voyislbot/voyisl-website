@@ -17,6 +17,7 @@
   --font:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 .sec,[id]{scroll-margin-top:84px}
 body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.7;font-size:15px;-webkit-font-smoothing:antialiased}
@@ -2175,7 +2176,7 @@ html[lang="en"] .metric-card strong.metric-stack{
   white-space:nowrap;
 }
 
-/* Solutions section hero and English-only VOYISL logo */
+/* Solutions section hero and English-only Voyager Intelligent Systems Limited logo */
 .page-hero.solutions-hero{
   aspect-ratio:4 / 1;
   min-height:0;
@@ -2241,9 +2242,21 @@ html[lang="en"] .page-hero.solutions-hero .hero-desc{
   hyphens:auto;
 }
 .logo-img.logo-img-en{
-  height:30px;
-  max-width:240px;
+  height:40px;
+  max-width:320px;
   object-fit:contain;
+}
+@media(max-width:1199px) and (min-width:1025px){
+  .logo-img.logo-img-en{
+    height:32px;
+    max-width:240px;
+  }
+}
+@media(max-width:1024px){
+  .logo-img.logo-img-en{
+    height:36px;
+    max-width:270px;
+  }
 }
 @media(max-width:760px){
   .page-hero.solutions-hero{
@@ -2255,8 +2268,8 @@ html[lang="en"] .page-hero.solutions-hero .hero-desc{
   .page-hero.solutions-hero .inner{width:100%}
   html[lang="en"] .page-hero.solutions-hero .inner{width:100%}
   .logo-img.logo-img-en{
-    height:25px;
-    max-width:190px;
+    height:32px;
+    max-width:255px;
   }
 }
 
