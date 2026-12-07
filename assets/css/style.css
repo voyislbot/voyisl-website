@@ -2184,7 +2184,7 @@ html[lang="en"] .metric-card strong.metric-stack{
   padding:76px 24px 0;
   background:
     linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.8) 46%,rgba(255,255,255,.2) 74%,rgba(255,255,255,.04) 100%),
-    url("../img/solutions-banner-20261113-perf-20261113.webp") center center / contain no-repeat;
+    url("../img/solutions-banner-20261113-perf-20261113-web-20261207.webp") center center / contain no-repeat;
   background-color:#edf7ff;
 }
 .page-hero.solutions-hero .bg{display:none}
@@ -2302,7 +2302,7 @@ html[lang="en"] .page-hero.solutions-hero .hero-desc{
 .solutions-hub-page .page-hero.solutions-hero{
   background:
     linear-gradient(90deg,rgba(255,255,255,.9) 0%,rgba(255,255,255,.68) 42%,rgba(255,255,255,.12) 72%,rgba(255,255,255,.02) 100%),
-    url("../img/solutions-banner-20261113-perf-20261113.webp") center center / contain no-repeat;
+    url("../img/solutions-banner-20261113-perf-20261113-web-20261207.webp") center center / contain no-repeat;
 }
 @media(max-width:760px){
   .page-hero.technology-hero .section-hero-subtitle,
@@ -2798,7 +2798,7 @@ html[lang="en"] .sec-head .bar{
   padding:76px 24px 0;
   background:
     linear-gradient(90deg,rgba(255,255,255,.86) 0%,rgba(255,255,255,.48) 46%,rgba(255,255,255,.04) 78%),
-    url("../img/about-banner-20261110.webp") center center / contain no-repeat;
+    url("../img/about-banner-20261110-web-20261207.webp") center center / contain no-repeat;
   background-color:#edf7ff;
 }
 .page-hero.about-hero .bg{display:none}
@@ -2821,7 +2821,7 @@ html[lang="en"] .sec-head .bar{
   display:flex;
   align-items:center;
   padding:76px 24px 0;
-  background:url("../img/privacy-policy-banner-20261110-perf-20261113.webp") center center / cover no-repeat;
+  background:url("../img/privacy-policy-banner-20261110-perf-20261113-web-20261207.webp") center center / cover no-repeat;
   background-color:#edf7ff;
 }
 .page-hero.privacy-hero .bg{display:none}
