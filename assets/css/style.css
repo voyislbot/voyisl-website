@@ -606,14 +606,14 @@ ul{list-style:none}
 .driving-footnote{max-width:980px;margin:22px auto 30px;padding:0 24px;color:#8d877e;font-size:12.5px;line-height:1.8}
 .driving-note-inline{display:inline;margin-left:.3em;color:#777169;font-size:.84em;line-height:inherit;overflow-wrap:anywhere}
 .hero .driving-note-inline,
-.page-hero .driving-note-inline{margin:0 0 0 .3em;color:#cfc9bf;text-align:inherit}
-.home-page .hero .driving-note-inline{color:#9c9488}
+.page-hero .driving-note-inline{margin:0 0 0 .3em;color:#5f5a52;text-align:inherit}
+.home-page .hero .driving-note-inline{color:#5f5a52}
 .driving-note-section{display:block;margin:.55em 0 0;text-align:center}
 .driving-note-card{display:block;margin:.35em 0 0;color:#68615a;font-size:.78em;line-height:1.65}
-.page-hero.solutions-hero .section-hero-subtitle .driving-note-inline{display:block;margin:.5em 0 0;color:#5f5540;font-size:.88em;font-weight:500;line-height:1.65}
-.page-hero.solutions-hero .hero-desc .driving-note-inline{color:#625c55}
+.page-hero.solutions-hero .section-hero-subtitle .driving-note-inline{display:block;margin:.5em 0 0;color:#5f5a52;font-size:.88em;font-weight:500;line-height:1.65}
+.page-hero.solutions-hero .hero-desc .driving-note-inline{color:#5f5a52}
 @media(max-width:760px){.driving-footnote{padding:0 26px;margin-top:18px;font-size:12px;line-height:1.7}}
-@media(max-width:760px){.driving-note-inline{font-size:.82em;line-height:inherit}.hero .driving-note-inline,.page-hero .driving-note-inline{color:#777169}.home-page .hero .driving-note-inline{color:#615b54}.page-hero.solutions-hero .section-hero-subtitle .driving-note-inline{color:#564c39}.page-hero.solutions-hero .hero-desc .driving-note-inline{color:#5d5750}}
+@media(max-width:760px){.driving-note-inline{font-size:.82em;line-height:inherit}.hero .driving-note-inline,.page-hero .driving-note-inline{color:#5f5a52}}
 .product-detail-block{margin-top:56px;padding-top:30px;border-top:1px solid var(--line)}
 .solution-related{margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
 .solution-related h3{font-size:20px;letter-spacing:2px;margin-bottom:18px}
