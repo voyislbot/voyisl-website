@@ -167,6 +167,9 @@ ul{list-style:none}
 .footer-bottom a{color:inherit;transition:color .2s}
 .footer-bottom a:hover{color:var(--gold-dark)}
 .footer-bottom .icp-link{white-space:nowrap}
+.footer-bottom .mps-record-link{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;vertical-align:middle}
+.footer-bottom .mps-record-icon{width:16px;height:18px;object-fit:contain;flex:0 0 auto}
+.footer-bottom .footer-record-sep{display:inline-block;margin:0 6px;color:#6f6961}
 /* ===== reveal ===== */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .35s ease,transform .45s ease}
 .reveal.in{opacity:1;transform:none}
